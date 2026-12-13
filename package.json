@@ -1,27 +1,28 @@
 {
-  "name": "webshot",
-  "type": "module",
-  "version": "1.0.0",
-  "description": "Web screenshot service built with Astro",
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
-  },
-  "dependencies": {
-    "@astrojs/vercel": "^11.0.3",
-    "astro": "^7.4.12"
-  },
-  "overrides": {
-    "path-to-regexp": "6.3.0",
-    "glob": "^13.0.6"
-  },
-  "keywords": [
-    "screenshot",
-    "web",
-    "astro"
-  ],
-  "author": "",
-  "license": "ISC"
+    "name": "webshot",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "Web screenshot service built with Astro",
+    "scripts": {
+        "dev": "astro dev",
+        "build": "astro build",
+        "preview": "astro preview",
+        "astro": "astro"
+    },
+    "dependencies": {
+        "@astrojs/vercel": "^11.0.3",
+        "astro": "^7.4.12"
+    },
+    "overrides": {
+        "path-to-regexp": "6.3.0",
+        "glob": "^13.0.6",
+        "tar": "^8.0.2"
+    },
+    "keywords": [
+        "screenshot",
+        "web",
+        "astro"
+    ],
+    "author": "",
+    "license": "ISC"
 }
